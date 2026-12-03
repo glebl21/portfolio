@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0f17">
+<title>Глеб — портфолио разработчика</title>
+<style>
+:root{--bg:#0b0f17;--card:#151c28;--card2:#1b2333;--line:#26303f;--txt:#e8edf5;--mut:#8b98ac;--dim:#5f6b7d;--blue:#5aa9ff;--violet:#a77bff;--gold:#f2c14e;--green:#43d19e}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:radial-gradient(1000px 600px at 10% -10%,rgba(90,169,255,.18),transparent 60%),radial-gradient(800px 500px at 95% 0%,rgba(167,123,255,.16),transparent 55%),var(--bg);color:var(--txt);font:15px/1.55 -apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.wrap{max-width:1240px;margin:0 auto;padding:44px 20px 90px}
+.hero{padding:10px 0 26px}
+.kicker{color:var(--blue);font-size:13px;letter-spacing:2px;text-transform:uppercase;font-weight:700}
+h1{font-size:44px;line-height:1.05;letter-spacing:-1.2px;margin:12px 0 12px;max-width:900px}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--blue),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--mut);font-size:16.5px;max-width:760px}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 6px}
+.stat{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:14px;padding:11px 16px;min-width:120px}
+.stat b{display:block;font-size:22px}.stat span{color:var(--mut);font-size:12px;text-transform:uppercase;letter-spacing:.6px}
+.filters{position:sticky;top:0;z-index:10;display:flex;gap:7px;flex-wrap:wrap;padding:12px 0;margin-top:16px;background:linear-gradient(180deg,rgba(11,15,23,.97),rgba(11,15,23,.85));backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.fbtn{cursor:pointer;background:var(--card);border:1px solid var(--line);color:var(--mut);border-radius:11px;padding:8px 13px;font:inherit;font-size:13.5px}
+.fbtn.on{background:var(--txt);color:#0b0f17;border-color:var(--txt);font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:14px;margin-top:18px}
+.card{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:16px;padding:17px 17px 14px;display:flex;flex-direction:column;gap:8px;transition:transform .12s,border-color .12s}
+.card:hover{transform:translateY(-2px);border-color:#3f5370}
+.top{display:flex;align-items:center;gap:8px}
+.cat{font-size:11.5px;color:#cfe0ff;border:1px solid #2f4568;background:#16233a;border-radius:999px;padding:2px 9px}
+.live{font-size:10.5px;font-weight:800;color:#0b0f17;background:var(--green);border-radius:6px;padding:2px 7px}
+.card h3{margin:0;font-size:19px;letter-spacing:-.3px}
+.sub{color:#b9c6d8;font-size:13.5px}
+.card p{margin:0;color:var(--mut);font-size:13.5px}
+.stack{display:flex;gap:5px;flex-wrap:wrap;margin-top:2px}
+.chip{font-size:11px;color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:2px 8px;background:#121926}
+.foot{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:6px}
+.size{font-size:11.5px;color:var(--dim)}
+.go{color:var(--blue);text-decoration:none;font-weight:700;font-size:13.5px}
+.contact{margin-top:44px;padding:26px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(180deg,#16202e,#111823);display:flex;gap:16px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.contact h2{margin:0;font-size:24px;letter-spacing:-.4px}
+.contact a{color:#0b0f17;background:var(--txt);padding:11px 18px;border-radius:11px;text-decoration:none;font-weight:700}
+@media(max-width:560px){.wrap{padding:26px 14px 70px}h1{font-size:31px}.grid{grid-template-columns:1fr}}
+</style></head>
+<body><div class="wrap">
+<div class="hero">
+  <div class="kicker">Портфолио · 2026</div>
+  <h1>Строю <em>веб-продукты</em>, парсеры и автоматизацию, которые приносят заявки</h1>
+  <div class="lead">Глеб. Full-stack: Next.js и FastAPI, парсинг данных, интеграции, боты и внутренние панели. Ниже — реальные проекты с рабочего стола: от SaaS-платформ до парсеров и медиа-ботов.</div>
+  <div class="stats">
+    <div class="stat"><b>24</b><span>проектов</span></div>
+    <div class="stat"><b>12</b><span>технологий</span></div>
+    <div class="stat"><b>5</b><span>направлений</span></div>
+  </div>
+</div>
+<div class="filters"><button class="fbtn on" data-cat="Все">Все</button><button class="fbtn" data-cat="SaaS">SaaS</button><button class="fbtn" data-cat="Данные">Данные</button><button class="fbtn" data-cat="E-commerce">E-commerce</button><button class="fbtn" data-cat="Автоматизация">Автоматизация</button><button class="fbtn" data-cat="Медиа">Медиа</button><button class="fbtn" data-cat="Инфраструктура">Инфраструктура</button><button class="fbtn" data-cat="Продукт">Продукт</button><button class="fbtn" data-cat="Сайт">Сайт</button><button class="fbtn" data-cat="Безопасность">Безопасность</button></div>
+<div class="grid" id="grid"><article class="card" data-cat="Данные">
+  <div class="top"><span class="cat">Данные</span><span class="live">LIVE</span></div>
+  <h3>Tomsk Base</h3>
+  <div class="sub">Интерактивная база бизнесов для обзвона</div>
+  <p>Парсер 2ГИС/Яндекс/OSM на 2758 компаний Томска. У каждого — план продажи: боль, 3 оффера с ценами, вопросы, первая фраза. Статусы звонков, фильтры, экспорт.</p>
+  <div class="stack"><span class="chip">Python</span><span class="chip">2GIS API</span><span class="chip">Yandex API</span><span class="chip">HTML/JS</span></div>
+  <div class="foot"><span class="size">live</span><a class="go" href="https://glebl21.github.io/tomsk-base/" target="_blank" rel="noopener">Открыть →</a></div>
+</article><article class="card" data-cat="SaaS">
+  <div class="top"><span class="cat">SaaS</span></div>
+  <h3>Parserpars</h3>
+  <div class="sub">Платформа парсинга и лидогенерации</div>
+  <p>SaaS с парсингом Telegram и Firecrawl, базой лидов, outreach-воронкой, тарифами и админкой. Мультиаккаунты, вебхуки, экспорт.</p>
+  <div class="stack"><span class="chip">Next.js</span><span class="chip">FastAPI</span><span class="chip">PostgreSQL</span><span class="chip">Docker</span></div>
+  <div class="foot"><span class="size">1.3 MB</span></div>
+</article><article class="card" data-cat="SaaS">
+  <div class="top"><span class="cat">SaaS</span></div>
+  <h3>MARBLE &amp; WOOD</h3>
+  <div class="sub">Карта производственных партнёров</div>
+  <p>Веб-сервис для поиска подрядчиков: 2ГИС-парсер, очередь модерации, карта с кластеризацией, роли admin/viewer, экспорт в Excel.</p>
+  <div class="stack"><span class="chip">React</span><span class="chip">FastAPI</span><span class="chip">PostGIS</span><span class="chip">Docker</span></div>
+  <div class="foot"><span class="size">2.2 MB</span></div>
+</article><article class="card" data-cat="E-commerce">
+  <div class="top"><span class="cat">E-commerce</span></div>
+  <h3>MetalVibe</h3>
+  <div class="sub">Каталог металлоизделий</div>
+  <p>Витрина металлопроката и изделий: каталог, фильтры, карточки, расчёт, интеграция с прайсами и выгрузкой на маркетплейсы.</p>
+  <div class="stack"><span class="chip">Next.js</span><span class="chip">TypeScript</span><span class="chip">Tailwind</span></div>
+  <div class="foot"><span class="size">116 MB</span></div>
+</article><article class="card" data-cat="SaaS">
+  <div class="top"><span class="cat">SaaS</span></div>
+  <h3>MWinstrument</h3>
+  <div class="sub">Маркетплейс производственных подрядчиков</div>
+  <p>Платформа для мебельного и металлопроизводства: каталог партнёров, заявки, админка, интеграция с картой и прайсами.</p>
+  <div class="stack"><span class="chip">Next.js</span><span class="chip">FastAPI</span><span class="chip">OpenAI</span></div>
+  <div class="foot"><span class="size">15 MB</span></div>
+</article><article class="card" data-cat="Данные">
+  <div class="top"><span class="cat">Данные</span></div>
+  <h3>Karta</h3>
+  <div class="sub">Карта города в тумане</div>
+  <p>Гео-сервис на Go: API, админ-CMS, слои POI, кэш тайлов, деплой на Vercel + Postgres. Высокая нагрузка, чистый бэкенд.</p>
+  <div class="stack"><span class="chip">Go</span><span class="chip">PostgreSQL</span><span class="chip">Vercel</span></div>
+  <div class="foot"><span class="size">192 MB</span></div>
+</article><article class="card" data-cat="Продукт">
+  <div class="top"><span class="cat">Продукт</span></div>
+  <h3>PokerOmniscience</h3>
+  <div class="sub">Тренажёр и аналитика покера</div>
+  <p>Локальное веб-приложение: разбор раздач, диапазоны, статистика, тренировка решений. React + FastAPI.</p>
+  <div class="stack"><span class="chip">Next.js</span><span class="chip">FastAPI</span><span class="chip">TypeScript</span></div>
+  <div class="foot"><span class="size">36 MB</span></div>
+</article><article class="card" data-cat="Автоматизация">
+  <div class="top"><span class="cat">Автоматизация</span></div>
+  <h3>AutoReg</h3>
+  <div class="sub">Мастерская автоматизации аккаунтов</div>
+  <p>Сквозная автоматизация: регистрация, прогрев, прокси, антидетект, очереди задач, веб-панель управления.</p>
+  <div class="stack"><span class="chip">Playwright</span><span class="chip">FastAPI</span><span class="chip">React</span></div>
+  <div class="foot"><span class="size">2.6 GB</span></div>
+</article><article class="card" data-cat="Автоматизация">
+  <div class="top"><span class="cat">Автоматизация</span></div>
+  <h3>Рассылка</h3>
+  <div class="sub">Массовые рассылки в Telegram</div>
+  <p>Сервис рассылок: Telethon-воркеры, очереди, антибан-задержки, статистика доставки, веб-панель.</p>
+  <div class="stack"><span class="chip">Telethon</span><span class="chip">FastAPI</span><span class="chip">React</span></div>
+  <div class="foot"><span class="size">25 MB</span></div>
+</article><article class="card" data-cat="Инфраструктура">
+  <div class="top"><span class="cat">Инфраструктура</span></div>
+  <h3>Kiro Gateway</h3>
+  <div class="sub">Шлюз к LLM API</div>
+  <p>Прокси-шлюз для моделей: ротация аккаунтов, ретраи, стриминг, OpenAI/Anthropic-совместимые эндпоинты, Docker.</p>
+  <div class="stack"><span class="chip">FastAPI</span><span class="chip">Docker</span><span class="chip">OpenAI</span></div>
+  <div class="foot"><span class="size">3 MB</span></div>
+</article><article class="card" data-cat="Инфраструктура">
+  <div class="top"><span class="cat">Инфраструктура</span></div>
+  <h3>Kiro Account Manager</h3>
+  <div class="sub">Менеджер аккаунтов</div>
+  <p>Панель управления пулом аккаунтов: статусы, лимиты, токены, массовые операции, экспорт.</p>
+  <div class="stack"><span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">Tailwind</span></div>
+  <div class="foot"><span class="size">30 MB</span></div>
+</article><article class="card" data-cat="Медиа">
+  <div class="top"><span class="cat">Медиа</span></div>
+  <h3>Mellstroy Meme Bot</h3>
+  <div class="sub">Бот нарезки и обработки видео</div>
+  <p>Telegram-бот + webapp: приём видео, нарезка по таймкодам, субтитры, рендер через FFmpeg, очередь задач.</p>
+  <div class="stack"><span class="chip">FastAPI</span><span class="chip">FFmpeg</span><span class="chip">SQLite</span></div>
+  <div class="foot"><span class="size">1 MB</span></div>
+</article><article class="card" data-cat="Медиа">
+  <div class="top"><span class="cat">Медиа</span></div>
+  <h3>Voice Transcriber</h3>
+  <div class="sub">Транскрибация голосовых</div>
+  <p>Бот принимает голосовые и превращает в текст: очередь, распознавание, форматирование, отправка обратно.</p>
+  <div class="stack"><span class="chip">Python</span><span class="chip">OpenAI</span><span class="chip">Telegram</span></div>
+  <div class="foot"><span class="size">0.1 MB</span></div>
+</article><article class="card" data-cat="Медиа">
+  <div class="top"><span class="cat">Медиа</span></div>
+  <h3>AI Generator Bot</h3>
+  <div class="sub">Бот-генератор контента</div>
+  <p>Генерация текстов и изображений в Telegram: тарифы, лимиты, история, оплата, админка.</p>
+  <div class="stack"><span class="chip">aiogram</span><span class="chip">PostgreSQL</span></div>
+  <div class="foot"><span class="size">0.2 MB</span></div>
+</article><article class="card" data-cat="SaaS">
+  <div class="top"><span class="cat">SaaS</span></div>
+  <h3>MWKP</h3>
+  <div class="sub">Приложение MWKP</div>
+  <p>Внутренний продукт: заявки, каталог, расчёты, AI-ассистент, интеграция с производством.</p>
+  <div class="stack"><span class="chip">Next.js</span><span class="chip">OpenAI</span></div>
+  <div class="foot"><span class="size">5.3 MB</span></div>
+</article><article class="card" data-cat="SaaS">
+  <div class="top"><span class="cat">SaaS</span></div>
+  <h3>Dealermaster Pro</h3>
+  <div class="sub">CRM для автодилеров</div>
+  <p>Учёт автомобилей, сделок и клиентов: воронка, документы, отчёты, роли. Postgres + Next.js.</p>
+  <div class="stack"><span class="chip">Next.js</span><span class="chip">PostgreSQL</span></div>
+  <div class="foot"><span class="size">0.6 MB</span></div>
+</article><article class="card" data-cat="SaaS">
+  <div class="top"><span class="cat">SaaS</span></div>
+  <h3>ZYNC CRM</h3>
+  <div class="sub">CRM-автоматизация</div>
+  <p>Воронки, задачи, интеграции, дашборды. Автоматизация рутины для небольшой команды.</p>
+  <div class="stack"><span class="chip">Next.js</span><span class="chip">PostgreSQL</span></div>
+  <div class="foot"><span class="size">2.2 MB</span></div>
+</article><article class="card" data-cat="Продукт">
+  <div class="top"><span class="cat">Продукт</span></div>
+  <h3>Нормы монтажа</h3>
+  <div class="sub">Справочник норм монтажа</div>
+  <p>Веб-справочник строительных норм с поиском, категориями и калькулятором.</p>
+  <div class="stack"><span class="chip">Next.js</span><span class="chip">PostgreSQL</span><span class="chip">Vercel</span></div>
+  <div class="foot"><span class="size">0.2 MB</span></div>
+</article><article class="card" data-cat="Инфраструктура">
+  <div class="top"><span class="cat">Инфраструктура</span></div>
+  <h3>Загрузка по контуру</h3>
+  <div class="sub">Внутренний портал загрузки</div>
+  <p>Портал загрузки документов и данных по контуру компании: роли, статусы, аудит, Docker.</p>
+  <div class="stack"><span class="chip">Next.js</span><span class="chip">Docker</span></div>
+  <div class="foot"><span class="size">0.8 MB</span></div>
+</article><article class="card" data-cat="Сайт">
+  <div class="top"><span class="cat">Сайт</span></div>
+  <h3>Round Table</h3>
+  <div class="sub">Лендинг продукта</div>
+  <p>Одностраничник с анимациями, формами и интеграцией с CRM.</p>
+  <div class="stack"><span class="chip">Next.js</span><span class="chip">Vercel</span></div>
+  <div class="foot"><span class="size">0.1 MB</span></div>
+</article><article class="card" data-cat="Сайт">
+  <div class="top"><span class="cat">Сайт</span></div>
+  <h3>Autoflow</h3>
+  <div class="sub">Лендинг автоматизации</div>
+  <p>Продающий лендинг услуг автоматизации: блоки, кейсы, калькулятор, заявка.</p>
+  <div class="stack"><span class="chip">Next.js</span><span class="chip">Tailwind</span></div>
+  <div class="foot"><span class="size">0.7 MB</span></div>
+</article><article class="card" data-cat="Безопасность">
+  <div class="top"><span class="cat">Безопасность</span></div>
+  <h3>KeyRaider</h3>
+  <div class="sub">Харвестер и валидатор API-ключей</div>
+  <p>Сканер открытых ключей: сбор из репозиториев и веба, проверка провайдеров, отчёт по живым ключам.</p>
+  <div class="stack"><span class="chip">Python</span><span class="chip">Async</span></div>
+  <div class="foot"><span class="size">6 MB</span></div>
+</article><article class="card" data-cat="Инфраструктура">
+  <div class="top"><span class="cat">Инфраструктура</span></div>
+  <h3>DashScope Media MCP</h3>
+  <div class="sub">MCP-сервер генерации медиа</div>
+  <p>MCP-сервер для генерации изображений/видео через DashScope: тулы, кэш, офлайн-тесты, установка в один клик.</p>
+  <div class="stack"><span class="chip">Python</span><span class="chip">MCP</span><span class="chip">OpenAI</span></div>
+  <div class="foot"><span class="size">0.2 MB</span></div>
+</article><article class="card" data-cat="Инфраструктура">
+  <div class="top"><span class="cat">Инфраструктура</span></div>
+  <h3>Pi Coding Agent</h3>
+  <div class="sub">Агентная оболочка для кодинга</div>
+  <p>CLI-агент с расширениями: инструменты, сессии, провайдеры моделей, контекст-менеджмент.</p>
+  <div class="stack"><span class="chip">TypeScript</span><span class="chip">Node.js</span></div>
+  <div class="foot"><span class="size">127 MB</span></div>
+</article></div>
+<div class="contact">
+  <h2>Нужен сайт, парсер или автоматизация?</h2>
+  <a href="mailto:glebl21@yandex.ru">Написать на почту</a>
+</div>
+</div>
+<script>
+const btns=[...document.querySelectorAll('.fbtn')];
+const cards=[...document.querySelectorAll('.card')];
+btns.forEach(b=>b.addEventListener('click',()=>{
+  btns.forEach(x=>x.classList.remove('on'));b.classList.add('on');
+  const c=b.dataset.cat;
+  cards.forEach(k=>{k.style.display=(c==='Все'||k.dataset.cat===c)?'':'none';});
+}));
+</script>
+</body></html>
